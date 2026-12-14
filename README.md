@@ -4,7 +4,7 @@ Cat opens a movable, cat-sized WoW-style viewer titled **Cat Viewer™** with a 
 
 ## Install
 
-Copy the `Cat` folder into the `Interface/AddOns/` directory for your client. For WoW Forever, use `_forever_/Interface/AddOns/`; for Retail, use `_retail_/Interface/AddOns/`. Keep `Cat.toc`, `CatGenerated.lua`, `Cat.lua`, `Bindings.xml`, `CatFrames/`, `assets/`, and `tools/` together inside the `Cat` folder.
+Copy the `Cat` folder into the `Interface/AddOns/` directory for your client. On Windows, this is usually under `World of Warcraft\_forever_\Interface\AddOns\` for WoW Forever or `World of Warcraft\_retail_\Interface\AddOns\` for Retail. On macOS, the corresponding folders are inside the World of Warcraft application folder. Keep `Cat.toc`, `CatGenerated.lua`, `Cat.lua`, `Bindings.xml`, `CatFrames/`, `assets/`, and `tools/` together inside the `Cat` folder.
 
 ## Settings
 
@@ -22,7 +22,11 @@ WoW cannot read raw `.gif` files or scan folders at runtime. The editable catalo
    { "name": "examplecat", "url": "https://example.com/cat.gif", "credit": "", "description": "" }
    ```
 
-2. On macOS, double-click `Import GIFs.command`. Or run `python3 tools/convert_gifs.py assets CatFrames` from the add-on folder. The updater downloads linked GIFs temporarily, converts them to WoW textures, and removes the temporary downloads afterward. Use a direct `.gif` file URL; gallery pages and sites that require sign-in will not work.
+2. Run the importer from the add-on folder:
+   - On macOS, double-click `Import GIFs.command`, or run `python3 tools/convert_gifs.py assets CatFrames` in Terminal.
+   - On Windows, double-click `Import GIFs.bat`. It uses the Python launcher (`py -3`) when available, then falls back to `python`. You can also run `py -3 tools\convert_gifs.py assets CatFrames` in Command Prompt or PowerShell. Install Python 3 if neither command is available.
+
+   The updater downloads linked GIFs temporarily, converts them to WoW textures, and removes the temporary downloads afterward. Use a direct `.gif` file URL; gallery pages and sites that require sign-in will not work.
 3. When importing a new GIF without a credit, the builder asks who submitted it and assigns a rarity automatically. Edit its `rarity`, `credit`, or `description` in `CatCatalog.json` whenever you like; existing values are preserved on later imports.
 4. Copy the updated `Cat` folder into WoW’s `Interface/AddOns/` folder and run `/reload` or restart WoW. The GIF is then available in the random preview and roulette. Roulette rewards show the rarity, `Credit: ...`, and description when provided.
 
