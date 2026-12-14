@@ -9,7 +9,6 @@ CatGeneratedAnimations = {
     { name = "fatt", rarity = "Uncommon", credit = "Liv", description = "", count = 50, width = 180, height = 180 },
     { name = "glorp", rarity = "Common", credit = "Helios", description = "", count = 22, width = 220, height = 220 },
     { name = "heart", rarity = "Common", credit = "Liv", description = "", count = 1, width = 180, height = 195 },
-    { name = "jumping", rarity = "Rare", credit = "Liv", description = "", count = 45, width = 150, height = 150 },
     { name = "knucks", rarity = "Rare", credit = "Helios", description = "", count = 1, width = 147, height = 232 },
     { name = "lunaistabby", rarity = "Uncommon", credit = "Liv", description = "", count = 44, width = 125, height = 187 },
     { name = "mimimimimimimi", rarity = "Rare", credit = "Liv", description = "", count = 31, width = 200, height = 249 },
