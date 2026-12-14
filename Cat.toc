@@ -1,0 +1,11 @@
+## Interface: 120107, 16001
+## Title: Cat
+## Notes: Cat viewer with optional roulette and rarity rewards.
+## Author: Cat
+## Version: 1.3.0
+## Category: Miscellaneous
+## Bindings: Bindings.xml
+## SavedVariables: CatDB
+
+CatGenerated.lua
+Cat.lua

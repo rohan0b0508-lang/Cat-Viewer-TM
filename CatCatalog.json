@@ -1,0 +1,130 @@
+{
+  "gifs": [
+    {
+      "name": "buh",
+      "rarity": "Common",
+      "credit": "Helios",
+      "description": ""
+    },
+    {
+      "name": "ceoofl9",
+      "rarity": "Rare",
+      "credit": "Helios",
+      "description": ""
+    },
+    {
+      "name": "chineseleaf",
+      "rarity": "Uncommon",
+      "credit": "Helios",
+      "description": ""
+    },
+    {
+      "name": "chonker",
+      "rarity": "Epic",
+      "credit": "Liv",
+      "description": ""
+    },
+    {
+      "name": "cup",
+      "rarity": "Uncommon",
+      "credit": "Helios",
+      "description": ""
+    },
+    {
+      "name": "fatt",
+      "rarity": "Uncommon",
+      "credit": "Liv",
+      "description": ""
+    },
+    {
+      "name": "glorp",
+      "rarity": "Common",
+      "credit": "Helios",
+      "description": ""
+    },
+    {
+      "name": "heart",
+      "rarity": "Common",
+      "credit": "Liv",
+      "description": ""
+    },
+    {
+      "name": "jumping",
+      "rarity": "Rare",
+      "credit": "Liv",
+      "description": ""
+    },
+    {
+      "name": "knucks",
+      "rarity": "Rare",
+      "credit": "Helios",
+      "description": ""
+    },
+    {
+      "name": "lunaistabby",
+      "rarity": "Uncommon",
+      "credit": "Liv",
+      "description": ""
+    },
+    {
+      "name": "mimimimimimimi",
+      "rarity": "Rare",
+      "credit": "Liv",
+      "description": ""
+    },
+    {
+      "name": "noted",
+      "rarity": "Legendary",
+      "credit": "Helios",
+      "description": ""
+    },
+    {
+      "name": "ohno",
+      "rarity": "Uncommon",
+      "credit": "Helios",
+      "description": ""
+    },
+    {
+      "name": "sleepy",
+      "rarity": "Rare",
+      "credit": "Liv",
+      "description": ""
+    },
+    {
+      "name": "stare",
+      "rarity": "Common",
+      "credit": "Helios",
+      "description": ""
+    },
+    {
+      "name": "stare2",
+      "rarity": "Epic",
+      "credit": "Helios",
+      "description": ""
+    },
+    {
+      "name": "trapped",
+      "rarity": "Common",
+      "credit": "Liv",
+      "description": ""
+    },
+    {
+      "name": "eyes",
+      "rarity": "Uncommon",
+      "credit": "Ro"
+    },
+    {
+      "name": "Jumping_Master",
+      "url": "https://i.pinimg.com/originals/ec/dd/28/ecdd28da1ae88bd95646a76b98349acc.gif",
+      "credit": "Ro",
+      "description": "He tried atleast",
+      "rarity": "Common"
+    }
+  ],
+  "template": {
+    "name": "replace_with_cat_name",
+    "url": "https://example.com/direct-cat.gif",
+    "credit": "",
+    "description": ""
+  }
+}

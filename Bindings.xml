@@ -1,0 +1,3 @@
+<Bindings>
+    <Binding name="CAT_TOGGLE" header="CAT">Cat_Toggle()</Binding>
+</Bindings>
