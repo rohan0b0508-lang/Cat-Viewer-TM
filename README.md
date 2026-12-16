@@ -1,5 +1,5 @@
 # Cat
-
+![Cat Viewer demo](screenshots/gifcat.gif)
 Cat opens a movable, cat-sized WoW-style viewer titled **Cat Viewer™** with a randomly selected cat animation. The viewer and settings use WoW’s framed panel style and built-in red close buttons. Its minimap button opens settings with a left-click; right-clicking the button shows or hides a cat. You can also use `/catwindow` or `/catshow`. Use `/catstats` (alias `/catseen`) to list completed roulette results from most landed to least.
 
 ## Install
