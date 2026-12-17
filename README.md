@@ -1,5 +1,5 @@
 # Cat Viewer™
-![Cat Viewer demo](screenshots/gifcatt.gif
+![Cat Viewer demo](screenshots/gifcatt.gif)
 This is a wow add-on for keeping your levelling fun in wow with cats and gambling. You can open the settings from the minimap or use `/catwindow` and `/catshow`. See your roulette totals with `/catstats`.
 
 ## Install
